@@ -167,6 +167,9 @@ getElement('pause').onclick = pause;
 getElement('drop').onclick = () => performAction('drop');
 getElement('skip').onclick = () => performAction('skip');
 
+/*
+ * Turn sound on/off, update label and aria-pressed, focus back to canvas.
+ */
 getElement('sound').onclick = () => {
   muted = !muted;
   getElement('sound').textContent = muted ? 'Sound off' : 'Sound on';
@@ -174,6 +177,8 @@ getElement('sound').onclick = () => {
   if (muted) {
     stopAudio();
   }
+  // Focus back to the canvas to keep keyboard controls active.
+  canvas.focus({ preventScroll: true });
 };
 
 for (const [elementId, keyName] of [
