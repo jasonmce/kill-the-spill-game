@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kill the Spill - help the USS Junkshot stop the BP oil spill</title>
+  <link rel="stylesheet" href="style.css?v=alaska-1">
+</head>
+
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="eyebrow">U.S.S. JUNKSHOT / GULF RESPONSE</p>
+        <h1>
+          Kill the Spill
+          <span>help the USS Junkshot stop the BP oil spill</span>
+        </h1>
+      </div><button id="sound" aria-pressed="false">Sound off</button>
+    </header>
+    <section class="hud" aria-label="Game status">
+      <div><small>TIME LEFT</small><strong id="time">1:40</strong></div>
+      <div class="progress"><small>PIPE BLOCKAGE <b
+            id="percent">0%</b></small><progress id="meter" value="0"
+          max="100">0%</progress></div>
+      <div><small>ON TARGET</small><strong id="hits">0</strong></div>
+    </section>
+    <div class="stage"><canvas id="game" width="640" height="480" tabindex="0"
+        aria-label="Kill the Spill. Move with left and right arrows. Down or space drops cargo; up skips cargo. P pauses.">Your
+        browser needs Canvas support to play.</canvas>
+      <div id="overlay" class="artwork">
+        <div class="card">
+          <p class="eyebrow">OPERATION JUNKSHOT</p>
+          <h2 id="title">Plug the pipe.</h2>
+          <p id="message">Drop cargo into the leaking pipe before time runs out.
+            Watch the sea turtles to judge the changing current. Aim upstream.</p>
+          <button id="start" disabled>Loading assets…</button>
+        </div>
+      </div>
+    </div>
+    <div class="controls">
+      <div class="movement"><button id="left"
+          aria-label="Move left">◀</button><button id="right"
+          aria-label="Move right">▶</button></div><button id="skip">Skip
+        <kbd>↑</kbd></button><button class="primary" id="drop">Drop cargo <kbd>↓
+          / Space</kbd></button><button id="pause"
+        disabled>Pause</button><button id="restart">Restart</button>
+    </div>
+    <p class="help">Move <kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd>
+      · Skip <kbd>↑</kbd> · Drop <kbd>↓</kbd> / <kbd>Space</kbd> · Pause
+      <kbd>P</kbd></p>
+    <p id="status" class="status" role="status">Recovering the original 2010
+      game, one junkshot at a time.</p>
+    <footer>
+      Credits: Jason McEachen (developer), Aaron Jansen (designer), Stephen Nowers
+    (sound) and Thomas Levine (sound).
+      <a href="https://github.com/jasonmce/kill-the-spill-game">Source code</a>
+    </footer>
+    </main>
+  <script type="module" src="game.js?v=alaska-1"></script>
+</body>
+
+</html>
